@@ -161,3 +161,10 @@ In a true production swarm, the AI extracting the signature (L1) doesn't know wh
 4. L3: Diversity vs. Accuracy
 We add a hard rule: minimum_entropy_diversity = 2.
 The system cannot proceed with a decision if all matched signatures share the same "Blind Spot Map."
+
+
+<!-- independent-audit-project-v0.1 -->
+## Independent audit project
+
+Note 2026-12-01: This repository is linked to the [Independent Code Audit, Anchor Resilience and Historical Precedence Protocol v0.1](https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md) — **PROPOSED**. See the [oldest-first progress list](https://github.com/JinnZ2/JinnZ2/blob/main/audit/REPOSITORY_STATUS.md) and [this repository’s current state](audit/PROJECT_STATUS.json). Publication is not audit completion or independent verification; original artifacts and registered baseline history remain intact.
+<!-- /independent-audit-project-v0.1 -->

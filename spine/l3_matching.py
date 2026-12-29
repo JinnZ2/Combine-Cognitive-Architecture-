@@ -666,9 +666,9 @@ class L3MatchingEngine:
         """Seed with known cognitive signatures"""
 
         # JinnZ2 signature (confirmed, consented)
-        kavik = CognitiveSignatureRecord(
-            signature_id="sig_kavik_001",
-            person_id="kavik",
+        owner = CognitiveSignatureRecord(
+            signature_id="sig_owner_001",
+            person_id="owner",
             primary_representation="spatial_3d_4d_geometric",
             processing_style="isomorphism_detection",
             grounding="embodied_consequence",
@@ -698,7 +698,7 @@ class L3MatchingEngine:
             extraction_confidence="HIGH",
             sessions_observed=12
         )
-        self.signatures[kavik.signature_id] = kavik
+        self.signatures[owner.signature_id] = owner
 
 
 # ─── L3 ORCHESTRATOR ──────────────────────────────────────────────────────────
@@ -777,10 +777,10 @@ def validate_l3():
 
     # Build minimal consent gate with JinnZ2 consented
     records = {
-        "kavik": ConsentRecord(person_id="kavik")
+        "owner": ConsentRecord(person_id="owner")
     }
-    records["kavik"].current_state = ConsentState.CONSENTED_FULL
-    records["kavik"].active_scopes = [
+    records["owner"].current_state = ConsentState.CONSENTED_FULL
+    records["owner"].active_scopes = [
         ConsentScope.MATCHING_PROBLEMS,
         ConsentScope.COLLISION_SPACES
     ]

@@ -807,9 +807,9 @@ def validate_l4():
     from consent_layer import ConsentRecord, ConsentScope, ConsentState, ConsentGate
 
     # Consent setup
-    records = {"kavik": ConsentRecord(person_id="kavik")}
-    records["kavik"].current_state = ConsentState.CONSENTED_FULL
-    records["kavik"].active_scopes = [
+    records = {"owner": ConsentRecord(person_id="owner")}
+    records["owner"].current_state = ConsentState.CONSENTED_FULL
+    records["owner"].active_scopes = [
         ConsentScope.MATCHING_PROBLEMS,
         ConsentScope.COLLISION_SPACES
     ]
@@ -885,7 +885,7 @@ def validate_l4():
     # Simulate collision event
     collision = CollisionEvent(
         piece_ids=["thermal_mass", "lora_mesh"],
-        participant_ids=["kavik", "elder_passive_cooling"],
+        participant_ids=["owner", "elder_passive_cooling"],
         recombination_occurred=True,
         new_geometry_emerged="passive_resilient_cold_chain_no_grid_dependency",
         geometry_tags_revealed=[

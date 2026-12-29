@@ -365,9 +365,9 @@ from spine.l3_matching import (
 )
 
 # A cognitive signature — extracted from behavior, not self-report
-kavik = CognitiveSignatureRecord(
+owner = CognitiveSignatureRecord(
     signature_id="sig_001",
-    person_id="kavik",
+    person_id="owner",
     primary_representation="spatial_geometric",
     processing_style="isomorphism_detection",
     grounding="embodied_consequence",
@@ -390,7 +390,7 @@ field = MatchField(confidence=MatchConfidence.MEDIUM)
 field.regions.append(ProbabilityRegion(
     region_type=RegionType.COLLAPSED_POINT,
     probability_density=0.85,
-    signature_ids=["kavik"],
+    signature_ids=["owner"],
     constraints_covered=["single_point_failure", "cascade_propagation"],
     reasoning="isomorphism detection + embodied consequence covers physics geometry"
 ))
@@ -399,7 +399,7 @@ field.regions.append(ProbabilityRegion(
 field.regions.append(ProbabilityRegion(
     region_type=RegionType.CONSTELLATION,
     probability_density=0.6,
-    signature_ids=["kavik", "chief_social_arbitrator"],
+    signature_ids=["owner", "chief_social_arbitrator"],
     constraints_covered=["deadlock_refusal"],
     recombination_potential=0.75,
     collision_space_required=True,
@@ -482,7 +482,7 @@ avoidance_obs = ConsequenceObservation(
 # Surgical recalibration — update ONLY the specific relationship that failed
 # NOT: "the whole system was wrong"
 # IS: "this piece underfit this geometry under these conditions"
-# Target: L3 fit score for kavik's signature on thermal geometry
+# Target: L3 fit score for owner's signature on thermal geometry
 # Target: L2 geometry tags on passive_cooling partial solution
 ```
 
@@ -930,7 +930,7 @@ registry = SystemRegistry()
 
 # Bootstrap sequence:
 # 1. Seed known signatures from behavioral observation (not surveys)
-#    registry.register_signature(kavik_sig)  # sessions_observed=15, HIGH confidence
+#    registry.register_signature(owner_sig)  # sessions_observed=15, HIGH confidence
 #
 # 2. Run against known problem (Superior-Tomah cold chain)
 #    registry.register_problem(cold_chain_problem)
@@ -1015,7 +1015,7 @@ obs_gap = ConsequenceObservation(
     gap_geometry="knowledge_transmission_incomplete_human_protocol_layer",
     gap_description="human_protocol_for_manual_mode_not_transmitted",
     time_since_intervention=timedelta(days=45),
-    observed_by="kavik"
+    observed_by="owner"
 )
 result3 = l5.record_observation(collision_id, obs_gap)
 # Recalibration signals:

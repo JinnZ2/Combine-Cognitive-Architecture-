@@ -662,7 +662,7 @@ def validate_l5():
             "human_protocol_layer": 0.55
         },
         time_since_intervention=timedelta(days=60),
-        observed_by="kavik"
+        observed_by="owner"
     )
     result4 = l5.record_observation(collision_id, obs4)
 
@@ -676,7 +676,7 @@ def validate_l5():
         gap_description="human_protocol_for_manual_mode_not_transmitted",
         gap_geometry="knowledge_transmission_incomplete_human_protocol_layer",
         time_since_intervention=timedelta(days=45),
-        observed_by="kavik"
+        observed_by="owner"
     )
     result5 = l5.record_observation(collision_id, obs5)
 
